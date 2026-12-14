@@ -3,39 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidad - Radar de Municipios</title>
+  <title>Política de Privacidad / Privacy Policy - Radar de Municipios</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1e293b; }
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1e293b; background: #ffffff; }
+    nav { background: #f1f5f9; padding: 12px 16px; border-radius: 8px; margin-bottom: 28px; font-weight: 600; }
+    nav a { color: #0284c7; text-decoration: none; margin-right: 16px; }
+    nav a:hover { text-decoration: underline; }
     h1 { color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
-    h2 { color: #1e293b; margin-top: 28px; }
+    h2 { color: #0f172a; margin-top: 26px; font-size: 1.2rem; }
+    hr { border: 0; border-top: 2px solid #cbd5e1; margin: 48px 0; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
   </style>
 </head>
 <body>
-  <h1>Política de Privacidad de Radar de Municipios</h1>
-  <p><strong>Última actualización:</strong> Diciembre de 2026</p>
-  <p><strong>Desarrollador:</strong> Víctor Álvarez</p>
 
-  <h2>1. Información que recopila la aplicación</h2>
-  <p><strong>Radar de Municipios</strong> accede a los datos de ubicación precisa (GPS) del dispositivo tanto en primer plano como en segundo plano (cuando la aplicación está cerrada o con la pantalla apagada) únicamente si el usuario concede el permiso correspondiente.</p>
+  <nav>
+    Idioma / Language: <a href="#es">🇪🇸 Español</a> | <a href="#en">🇬🇧 English</a>
+  </nav>
 
-  <h2>2. Finalidad del uso de la ubicación</h2>
-  <p>La ubicación se utiliza exclusivamente en tiempo real para:</p>
-  <ul>
-    <li>Identificar el término municipal, provincia y comunidad autónoma en los que se encuentra el usuario en cada momento.</li>
-    <li>Emitir avisos sonoros o notificaciones al cruzar límites municipales.</li>
-    <li>Registrar el progreso local del pasaporte de exploración, estadísticas de ruta y cálculos de rumbo hacia municipios cercanos o trifinios.</li>
-  </ul>
+  <!-- ESPAÑOL -->
+  <section id="es">
+    <h1>Política de Privacidad — Radar de Municipios</h1>
+    <p><strong>Fecha de entrada en vigor y última actualización:</strong> 14 de diciembre de 2026<br>
+    <strong>Desarrollador:</strong> Víctor Álvarez (Urbex92)<br>
+    <strong>Aplicación:</strong> Radar de Municipios (<code>es.victoralvarez.radarmunicipios</code>)<br>
+    <strong>Contacto:</strong> <a href="mailto:victor92contacto@gmail.com">victor92contacto@gmail.com</a></p>
 
-  <h2>3. Almacenamiento local y ausencia de servidores externos</h2>
-  <p><strong>Radar de Municipios funciona de forma 100% offline.</strong> Ningún dato de ubicación, historial de rutas, tiempos ni estadísticas personales se envía a servidores externos, ni se recopila por el desarrollador, ni se comparte con terceros bajo ninguna circunstancia. Toda la información permanece almacenada únicamente en la memoria local del dispositivo del usuario, quien puede exportarla o borrarla en cualquier momento.</p>
+    <h2>1. Resumen y funcionamiento 100 % sin conexión</h2>
+    <p><strong>Radar de Municipios</strong> es una aplicación de utilidad geográfica y exploración diseñada para funcionar completamente sin conexión a Internet (<em>offline</em>). No requiere crear una cuenta de usuario, no incluye publicidad, no utiliza herramientas de analítica ni rastreo (como Firebase Analytics o Crashlytics) y no envía ningún dato personal a servidores propios ni de terceros.</p>
 
-  <h2>4. Permisos adicionales</h2>
-  <ul>
-    <li><strong>Notificaciones y vibración:</strong> Para mostrar la notificación permanente del servicio de radar activo y avisar al cruzar municipios.</li>
-    <li><strong>Sensores de orientación:</strong> Para el funcionamiento de la brújula y el radar direccional.</li>
-  </ul>
+    <h2>2. Datos de ubicación (primer y segundo plano)</h2>
+    <p>Para cumplir su función principal, la aplicación solicita acceso a la <strong>ubicación precisa y aproximada (GPS)</strong> del dispositivo:</p>
+    <ul>
+      <li><strong>En primer plano:</strong> Para mostrar en tiempo real el término municipal, provincia, comunidad autónoma, altitud, velocidad y rumbo hacia municipios cercanos o trifinios mientras la pantalla está activa.</li>
+      <li><strong>En segundo plano (<code>ACCESS_BACKGROUND_LOCATION</code>):</strong> Únicamente si el usuario lo autoriza expresamente tras el aviso informativo dentro de la app, el servicio en primer plano continúa procesando las coordenadas GPS con la pantalla apagada o la aplicación minimizada para detectar cruces de límites municipales, emitir avisos por voz o notificación y contabilizar el tiempo y distancia de exploración en el pasaporte municipal.</li>
+    </ul>
+    <p>El procesamiento de coordenadas se realiza íntegramente en tiempo real en la memoria del dispositivo. <strong>Ninguna coordenada GPS ni historial de ubicación abandona tu teléfono.</strong></p>
 
-  <h2>5. Contacto</h2>
-  <p>Si tienes cualquier pregunta sobre esta Política de Privacidad, puedes contactar con el desarrollador en: <strong>victor92contacto@gmail.com</strong></p>
+    <h2>3. Información almacenada localmente en tu dispositivo</h2>
+    <p>La aplicación guarda exclusivamente en el almacenamiento privado de tu teléfono (<code>SharedPreferences</code>):</p>
+    <ul>
+      <li>Municipios visitados, fecha de visita, número de visitas, tiempo acumulado, distancia recorrida y nivel de exploración (<em>De paso</em>, <em>Conquistado</em> o <em>Explorado</em>).</li>
+      <li>Logros desbloqueados y preferencias de uso (como la activación de avisos por voz).</li>
+    </ul>
+    <p>Además, el usuario puede generar voluntariamente archivos de exportación (copias de seguridad en formato <code>.json</code> o rutas en formato <code>.gpx</code>) en la carpeta que elija mediante el selector del sistema Android.</p>
+
+    <h2>4. Permisos adicionales del dispositivo</h2>
+    <ul>
+      <li><strong>Notificaciones y vibración:</strong> Necesarios para mantener visible la notificación del servicio de radar activo en Android y alertar al entrar en un nuevo municipio.</li>
+      <li><strong>Sensores de movimiento y orientación:</strong> Utilizados localmente para el funcionamiento de la brújula y la orientación hacia municipios limítrofes.</li>
+    </ul>
+
+    <h2>5. Retención y eliminación de datos</h2>
+    <p>Dado que el desarrollador no recibe ni almacena datos en servidores externos, tienes control total sobre tu información. Puedes eliminar todos tus registros en cualquier momento borrando los datos de almacenamiento de la aplicación desde los ajustes de Android o desinstalando la aplicación.</p>
+
+    <h2>6. Comunicaciones de soporte</h2>
+    <p>Si contactas con el desarrollador por correo electrónico en <a href="mailto:victor92contacto@gmail.com">victor92contacto@gmail.com</a>, tu dirección de correo y el contenido del mensaje se utilizarán únicamente para atender tu consulta o incidencia técnica y no se compartirán con terceros.</p>
+
+    <h2>7. Privacidad de menores</h2>
+    <p>Esta aplicación no está dirigida específicamente a menores de 13 años ni recopila intencionadamente datos personales de menores.</p>
+
+    <h2>8. Cambios en esta política</h2>
+    <p>Cualquier modificación futura en el funcionamiento de la aplicación que afecte a la privacidad se reflejará actualizando esta página y su fecha de vigencia.</p>
+  </section>
+
+  <hr>
+
+  <!-- ENGLISH -->
+  <section id="en">
+    <h1>Privacy Policy — Radar de Municipios</h1>
+    <p><strong>Effective date and last updated:</strong> December 14, 2026<br>
+    <strong>Developer:</strong> Víctor Álvarez (Urbex92)<br>
+    <strong>Application:</strong> Radar de Municipios (<code>es.victoralvarez.radarmunicipios</code>)<br>
+    <strong>Contact:</strong> <a href="mailto:victor92contacto@gmail.com">victor92contacto@gmail.com</a></p>
+
+    <h2>1. Overview &amp; 100% Offline Operation</h2>
+    <p><strong>Radar de Municipios</strong> is a geographic utility and exploration application built to operate entirely offline. It does not require user registration, contains no advertisements, uses no third-party analytics or crash-reporting SDKs (such as Firebase Analytics, Crashlytics, or AdMob), and never transmits personal data to developer-owned or third-party servers.</p>
+
+    <h2>2. Location Data (Foreground and Background)</h2>
+    <p>To deliver its core functionality, the application requests access to <strong>precise and approximate device location (GPS)</strong>:</p>
+    <ul>
+      <li><strong>Foreground use:</strong> To identify in real time the Spanish municipality, province, autonomous community, altitude, speed, and bearing toward nearby municipalities or tripoints while the app is on screen.</li>
+      <li><strong>Background use (<code>ACCESS_BACKGROUND_LOCATION</code>):</strong> Only when explicitly granted by the user after the in-app prominent disclosure dialog, the foreground location service continues reading GPS coordinates while the screen is off or the app is minimized in order to detect municipal boundary crossings, trigger voice/notification alerts, and update local exploration progress in the user's municipal passport.</li>
+    </ul>
+    <p>All location calculations occur locally on the device in real time. <strong>No GPS coordinates or location history are ever uploaded or shared outside your device.</strong></p>
+
+    <h2>3. Information Stored Locally on Your Device</h2>
+    <p>The app stores the following data solely within local private app storage (<code>SharedPreferences</code>):</p>
+    <ul>
+      <li>Visited municipalities, visit timestamps, visit counts, accumulated time/distance, and exploration tier (<em>De paso</em>, <em>Conquistado</em>, or <em>Explorado</em>).</li>
+      <li>Unlocked achievements and local app preferences (such as voice announcements).</li>
+    </ul>
+    <p>Users may also manually export backup files (<code>.json</code>) or route waypoints (<code>.gpx</code>) to a user-selected location via the Android system file picker.</p>
+
+    <h2>4. Additional Device Permissions</h2>
+    <ul>
+      <li><strong>Notifications and vibration:</strong> Required to display the ongoing foreground radar notification on Android and alert the user when entering a new municipality.</li>
+      <li><strong>Orientation and motion sensors:</strong> Used locally to power the compass and directional radar toward neighboring municipalities.</li>
+    </ul>
+
+    <h2>5. Data Retention and Deletion</h2>
+    <p>Because no user data is collected on external servers, you retain full control over your records. You can delete all stored progress at any time by clearing the app's storage in Android Settings or uninstalling the application.</p>
+
+    <h2>6. Support Communications</h2>
+    <p>If you contact the developer via email at <a href="mailto:victor92contacto@gmail.com">victor92contacto@gmail.com</a>, your email address and message will be used solely to respond to your inquiry or technical issue and will not be shared with third parties.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>This application is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy if the application's features or legal requirements change. Any updates will be published on this page with a revised effective date.</p>
+  </section>
+
 </body>
 </html>
